@@ -21,4 +21,6 @@ Over time it should collect:
 
 ## Status
 
-Just getting started. The first step is working out where to begin.
+The first decisions are made: a custom engine, written in Rust, rendering with wgpu. The reasoning is in [Decision 001](decisions/001-engine-language-and-graphics.md), and the research behind it is in [`reports/`](reports/) and [`research_notes/`](research_notes/).
+
+Next is a short Rust warm-up, then the first milestone: a fly-around view of a small procedurally generated block world.
